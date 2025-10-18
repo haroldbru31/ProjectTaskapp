@@ -124,3 +124,18 @@ _modules/*
 
 /results/
 /phpunit*.xml
+
+# === TaskApp Custom Ignores ===
+
+# Environment config
+.env
+
+# Composer vendor dependencies
+/vendor/
+
+# Writable directory (logs, cache, uploads)
+/writable/*
+
+# Uploaded profile images except default
+/public/uploads
+!public/uploads/default.png
